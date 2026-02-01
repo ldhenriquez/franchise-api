@@ -1,0 +1,35 @@
+### Create franchise
+POST http://localhost:8080/api/franchises
+Content-Type: application/json
+
+{
+  "name": "Franquicia Demo"
+}
+
+### Add branch (replace franchiseId)
+POST http://localhost:8080/api/franchises/{{franchiseId}}/branches
+Content-Type: application/json
+
+{
+  "name": "Sucursal Centro"
+}
+
+### Add product (replace branchId)
+POST http://localhost:8080/api/branches/{{branchId}}/products
+Content-Type: application/json
+
+{
+  "name": "Producto A",
+  "stock": 15
+}
+
+### Update stock (replace productId)
+PATCH http://localhost:8080/api/products/{{productId}}/stock
+Content-Type: application/json
+
+{
+  "stock": 30
+}
+
+### Max stock by branch for franchise
+GET http://localhost:8080/api/franchises/{{franchiseId}}/max-stock-products

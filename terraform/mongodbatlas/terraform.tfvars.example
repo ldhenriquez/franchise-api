@@ -1,0 +1,14 @@
+mongodb_atlas_public_key  = "PUT_YOUR_PUBLIC_KEY"
+mongodb_atlas_private_key = "PUT_YOUR_PRIVATE_KEY"
+mongodb_atlas_org_id      = "PUT_YOUR_ORG_ID"
+
+# Optional overrides
+# project_name = "franchise-api-project"
+# cluster_name = "franchise-api-cluster"
+# provider_name = "AWS"
+# provider_region_name = "US_EAST_1"
+# instance_size_name = "M0"
+# db_username = "franchise_user"
+# db_password = "change_me_strong_password"
+# db_name = "franchise_db"
+# allowed_cidr = "YOUR_PUBLIC_IP/32"
